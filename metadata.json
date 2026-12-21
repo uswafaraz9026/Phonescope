@@ -1,0 +1,6 @@
+{
+  "name": "PhoneScope",
+  "description": "Global smartphone information platform with Pakistan-focused prices, full specifications, side-by-side comparisons, upcoming phones, and editorial reviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
